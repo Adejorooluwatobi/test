@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Updates — AWEDI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="assets/css/style.css?v=2.1.6">
+</head>
+<body>
+    <div id="toast-container"></div>
+    <div id="header-placeholder"></div>
+
+    <main class="page-wrap">
+        <div class="main-content">
+      <section class="section" style="background:linear-gradient(135deg,#1a2a4a,#2a4a8a);padding:80px 5% 60px;">
+        <div class="section-inner" style="text-align:center;">
+          <h1 id="news-banner-header" style="font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,52px);font-weight:900;color:#fff;margin-bottom:14px;">News & Stories 📰</h1>
+          <h2 id="news-banner-title" style="display:none;font-size:22px;font-weight:600;color:rgba(255,255,255,.9);margin-bottom:10px;"></h2>
+          <p id="news-banner-desc" style="font-size:16px;color:rgba(255,255,255,.75);max-width:520px;margin:0 auto;line-height:1.7;">Real stories from the field. Updates from our programs. Impact that you helped create.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-inner">
+          <div class="news-grid" id="news-grid">
+            <!-- Populated by assets/js/news.js; Fallbacks below -->
+            <div class="news-card"><div class="news-img ni-1">🌱</div><div class="news-body"><div class="news-tag">Program Update</div><div class="news-title">Child Literacy Drive Hits 80% Target — 482 Children Now in School</div><div class="news-excerpt">After 9 months of field work across Lagos Island and Abuja Municipal, our flagship program has enrolled 482 children who had never set foot in a classroom.</div><div class="news-footer"><span>March 20, 2025</span><span class="read-more" onclick="toast('info','Article','Full article opening...','📖')">Read More →</span></div></div></div>
+            <div class="news-card"><div class="news-img ni-2">💧</div><div class="news-body"><div class="news-tag">Field Report</div><div class="news-title">18 New Boreholes Installed in Kano Communities This Quarter</div><div class="news-excerpt">Our Clean Water Initiative team completed the third phase of borehole installations, bringing safe water access to over 3,200 residents across 6 Kano communities.</div><div class="news-footer"><span>March 15, 2025</span><span class="read-more" onclick="toast('info','Article','Full article opening...','📖')">Read More →</span></div></div></div>
+            <div class="news-card"><div class="news-img ni-3">🏆</div><div class="news-body"><div class="news-tag">Recognition</div><div class="news-title">RootsBridge Wins "Best NGO 2024" Award at Lagos Development Summit</div><div class="news-excerpt">We were humbled to receive the NGO Accountability Board's highest honour, recognizing our transparent reporting and measurable community outcomes.</div><div class="news-footer"><span>March 2, 2025</span><span class="read-more" onclick="toast('info','Article','Full article opening...','📖')">Read More →</span></div></div></div>
+            <div class="news-card"><div class="news-img" style="background:linear-gradient(135deg,#8a4a1a,#c08030);">👩‍💼</div><div class="news-body"><div class="news-tag">Impact Story</div><div class="news-title">How a ₦150,000 Micro-Loan Changed Everything for Mama Adaeze</div><div class="news-excerpt">Mama Adaeze was selling groundnuts on the roadside when RootsBridge found her. Two years later, she runs a thriving fabric business employing 4 women.</div><div class="news-footer"><span>Feb 28, 2025</span><span class="read-more" onclick="toast('info','Article','Full article opening...','📖')">Read More →</span></div></div></div>
+            <div class="news-card"><div class="news-img" style="background:linear-gradient(135deg,#1a4a2a,#3a8a50);">🌾</div><div class="news-body"><div class="news-tag">Program Launch</div><div class="news-title">New Food Security Program Launches in Benue and Nasarawa States</div><div class="news-excerpt">290 smallholder farmers across the North-Central food belt will receive training, seeds, and market access through our newest program, launching April 2025.</div><div class="news-footer"><span>Feb 20, 2025</span><span class="read-more" onclick="toast('info','Article','Full article opening...','📖')">Read More →</span></div></div></div>
+            <div class="news-card"><div class="news-img" style="background:linear-gradient(135deg,#4a1a8a,#7a3ac0);">🎓</div><div class="news-body"><div class="news-tag">Partnerships</div><div class="news-title">Tony Elumelu Foundation Pledges ₦5M to RootsBridge Youth Skills Program</div><div class="news-excerpt">A landmark partnership that will scale the Youth Skills Training program to cover Lagos, Abuja, and Port Harcourt — reaching 500 young Nigerians by December 2025.</div><div class="news-footer"><span>Feb 10, 2025</span><span class="read-more" onclick="toast('info','Article','Full article opening...','📖')">Read More →</span></div></div></div>
+          </div>
+        </div>
+      </section>
+    </div>
+        <div id="footer-placeholder"></div>
+    </main>
+
+    <script src="assets/js/config.js?v=2.1.16"></script>
+    <script src="assets/js/script.js?v=2.1.16"></script>
+    <script src="assets/js/news.js?v=2.1.16"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof loadIncludes === 'function') loadIncludes();
+            if (typeof initNews === 'function') initNews();
+        });
+    </script>
+</body>
+</html>
